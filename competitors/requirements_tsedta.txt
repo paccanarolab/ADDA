@@ -1,0 +1,12 @@
+# Install in the separate working TSEDTA environment, not in ADDA's ESM-C environment.
+# Install a CUDA-compatible PyTorch build matching your system first.
+fair-esm==2.0.0
+torch
+rdkit==2026.9.2
+numpy
+pandas
+scipy
+scikit-learn
+tqdm
+matplotlib
+tensorboardX

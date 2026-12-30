@@ -1,0 +1,7 @@
+split,model,seed,path
+warm,ADDA,42,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\results\runs\seed_42\20261229_162342_898120\warm\test_predictions.csv
+warm,ADDA,43,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\results\runs\seed_43\20261229_163703_391609\warm\test_predictions.csv
+warm,ADDA,44,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\results\runs\seed_44\20261229_164954_691906\warm\test_predictions.csv
+cold_protein,ADDA,42,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\results\runs\seed_42\20261229_163249_244079\cold_protein\test_predictions.csv
+cold_protein,ADDA,43,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\results\runs\seed_43\20261229_164702_294930\cold_protein\test_predictions.csv
+cold_protein,ADDA,44,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\results\runs\seed_44\20261229_165839_824783\cold_protein\test_predictions.csv

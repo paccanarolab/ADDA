@@ -1,0 +1,12 @@
+Measurements: 19046; interactions: 14536; pairs: 7268; drugs: 8582; proteins: 574
+warm: counts=(5083, 403, 782), reference=(5083, 403, 782), SHA256 checks={'data/processed/enantiomer_pairs.csv': 'exact', 'data/processed/proteins.csv': 'exact', 'data/processed/affinities.csv': 'exact', 'data/processed/drugs.csv': 'exact', 'data/splits/warm.json': 'exact', 'data/splits/paper/warm.json': 'exact'}
+cold_protein: counts=(5106, 262, 991), reference=(5106, 262, 991), SHA256 checks={'data/processed/enantiomer_pairs.csv': 'exact', 'data/processed/proteins.csv': 'exact', 'data/processed/affinities.csv': 'exact', 'data/processed/drugs.csv': 'exact', 'data/splits/cold_protein.json': 'exact', 'data/splits/paper/cold_protein.json': 'exact'}
+.Training seed 42
+Training seed 43
+Training seed 44
+Training seed 43
+.
+----------------------------------------------------------------------
+Ran 2 tests in 1.313s
+
+OK

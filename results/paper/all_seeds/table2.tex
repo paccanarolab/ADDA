@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\caption{Binding affinity and stereoselectivity prediction. Values are mean $\pm$ sample standard deviation across independent runs.}
+\label{tab:adda-affinity}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccccc@{}}
+\toprule
+& \multicolumn{3}{c}{Binding affinity} & \multicolumn{2}{c}{Signed difference} & \multicolumn{3}{c}{Stereoselectivity by $\delta$} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(l){7-9}
+& \multicolumn{3}{c}{$y$} & \multicolumn{2}{c}{$\Delta y$} & $\delta=0$ & $0<\delta<1$ & $\delta\geq1$ \\
+Method & RMSE$\downarrow$ & $R^2\uparrow$ & CI$\uparrow$ & RMSE$\downarrow$ & $r\uparrow$ & MAE$\downarrow$ & Acc. (\%)$\uparrow$ & Acc. (\%)$\uparrow$ \\
+\midrule
+\multicolumn{9}{@{}l}{\textit{Warm start}}\\
+ADDA ($\lambda=0.75$) & \shortstack[c]{\textbf{0.737}\\{\scriptsize$\pm 0.007$}} & \shortstack[c]{\textbf{0.692}\\{\scriptsize$\pm 0.006$}} & \shortstack[c]{\textbf{0.817}\\{\scriptsize$\pm 0.002$}} & \shortstack[c]{\textbf{0.587}\\{\scriptsize$\pm 0.007$}} & \shortstack[c]{\textbf{0.743}\\{\scriptsize$\pm 0.001$}} & \shortstack[c]{\textbf{0.352}\\{\scriptsize$\pm 0.029$}} & \shortstack[c]{\textbf{70.266}\\{\scriptsize$\pm 1.448$}} & \shortstack[c]{\textbf{92.735}\\{\scriptsize$\pm 1.334$}} \\
+\midrule
+\multicolumn{9}{@{}l}{\textit{Protein cold start}}\\
+ADDA ($\lambda=0.75$) & \shortstack[c]{\textbf{1.029}\\{\scriptsize$\pm 0.065$}} & \shortstack[c]{\textbf{0.379}\\{\scriptsize$\pm 0.079$}} & \shortstack[c]{\textbf{0.704}\\{\scriptsize$\pm 0.036$}} & \shortstack[c]{\textbf{0.657}\\{\scriptsize$\pm 0.070$}} & \shortstack[c]{\textbf{0.664}\\{\scriptsize$\pm 0.090$}} & \shortstack[c]{\textbf{0.193}\\{\scriptsize$\pm 0.024$}} & \shortstack[c]{\textbf{63.870}\\{\scriptsize$\pm 2.197$}} & \shortstack[c]{\textbf{88.280}\\{\scriptsize$\pm 4.093$}} \\
+\bottomrule
+\end{tabular*}
+\end{table*}

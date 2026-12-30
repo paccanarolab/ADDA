@@ -1,0 +1,56 @@
+{
+  "dataset": "BindingDB-2026-12-source-verified",
+  "counts": {
+    "measurements": 19046,
+    "interactions": 14536,
+    "pairs": 7268,
+    "drugs": 8582,
+    "proteins": 574
+  },
+  "source_counts": {
+    "warm": [
+      5083,
+      733,
+      1452
+    ],
+    "cold_protein": [
+      5106,
+      572,
+      1590
+    ]
+  },
+  "paper_counts": {
+    "warm": [
+      5083,
+      403,
+      782
+    ],
+    "cold_protein": [
+      5106,
+      262,
+      991
+    ]
+  },
+  "sha256": {
+    "data/audit/comparison.txt": "dd59bb62763e1c8b60cf78f1b32685dd74857ca97192aa52bba5befdcdd73b92",
+    "data/audit/curation_audit.py": "e12fe3c37ddaa89e7a0b3f3a42ab2ad77a6339010cfd3bf708a55a0428e1304a",
+    "data/audit/flags.txt": "43d4326916ef8671e8c6c87655c0faaadd36259445cb480d546c2ea83ae479c9",
+    "data/audit/generator_inputs.txt": "f3d0e40a03b212cd8baf39a2d4ebee2c3bd6c25c13e11ac56ded70ad1a5b66d9",
+    "data/audit/membership_summary.txt": "e167cae47c8f770e6c518837d2fbc902420ca3f8b70216a408c271bb096493dd",
+    "data/audit/pair_flags.csv": "945b7bb4f48e8951e66a61353afe3aae6f961f52b769674fc5f87d5e709a20ad",
+    "data/audit/partition_membership.csv": "c70e5606a55ce3e1a74248993f5b1bb2e50f54dcb125fc65436a53d2b57791a4",
+    "data/audit/project_tests.txt": "08ad173495b3516f823ac30bf2d7567c3a4574f719136752f5e4c94c2343bd53",
+    "data/audit/validation.txt": "77cf7aa4c08fa9f8ca8063c5c25d37f27b2667033071398ff5addae809a6a660",
+    "data/processed/affinities.csv": "f123a92128a089ab28205148bf4db7901a34d88b26502a62fcf506fed88cc047",
+    "data/processed/curation_exclusion_log.csv": "91ec1b91f55c1cdc3b7ee29e03e2e201b47f6e06bcbcb4e0ed7c4e332f0be528",
+    "data/processed/curation_match_report.csv": "9c6de492bbc1f29bd3149b2f10ad41b0f7f63b7ac0fe5675415a6777adabce37",
+    "data/processed/curation_summary.json": "128441c96ba337232fb905d4ed850eacb391767d97fa72cf514ff4af33890b33",
+    "data/processed/drugs.csv": "e880b7e4552c5f7dcd87e4682be655bda48d302b614ce67e26b7c531b21bdb82",
+    "data/processed/enantiomer_pairs.csv": "ad8fa929e95ddec7b43cfbed470b1873f01db6810276dde30b08a8be3e526b1e",
+    "data/processed/proteins.csv": "365aa70d244da71a5c39c81edb084c23438e1b9c3fb270539dbf3f7b3aa822c4",
+    "data/splits/cold_protein.json": "52b97ece1df611ee1275a8c699f1a29906f9615aec214d9e55b4ca68af040d70",
+    "data/splits/paper/cold_protein.json": "127856df71a9ce57bc664e186fee2de201f8fd0dab67c0bd3032bc4dfbcebb4b",
+    "data/splits/paper/warm.json": "1bc4569f0053eabe1bda0e4f7f3b082faa421bbcd09e3ab29be657867ba0315a",
+    "data/splits/warm.json": "8d5e96c1581f6219bdcc46f83448d631c568e54cc511f6bb821fe6fd2eb7bc84"
+  }
+}

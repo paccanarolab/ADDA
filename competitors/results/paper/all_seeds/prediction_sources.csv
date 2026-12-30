@@ -1,0 +1,25 @@
+split,model,seed,path
+warm,GraphDTA,42,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\GraphDTA\seed_42\20261229_171524_236178\warm\test_predictions.csv
+warm,GraphDTA,43,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\GraphDTA\seed_43\20261229_182207_751241\warm\test_predictions.csv
+warm,GraphDTA,44,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\GraphDTA\seed_44\20261229_193110_505535\warm\test_predictions.csv
+warm,AttentionDTA,42,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\AttentionDTA\seed_42\20261229_204053_110162\warm\test_predictions.csv
+warm,AttentionDTA,43,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\AttentionDTA\seed_43\20261229_211600_771413\warm\test_predictions.csv
+warm,AttentionDTA,44,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\AttentionDTA\seed_44\20261229_213951_440931\warm\test_predictions.csv
+warm,TSEDTA_encoder_adapter,42,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\TSEDTA_encoder_adapter\seed_42\20261230_011814_381826\warm\test_predictions.csv
+warm,TSEDTA_encoder_adapter,43,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\TSEDTA_encoder_adapter\seed_43\20261230_041718_215640\warm\test_predictions.csv
+warm,TSEDTA_encoder_adapter,44,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\TSEDTA_encoder_adapter\seed_44\20261230_080720_219424\warm\test_predictions.csv
+warm,ADDA,42,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\results\runs\seed_42\20261229_162342_898120\warm\test_predictions.csv
+warm,ADDA,43,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\results\runs\seed_43\20261229_163703_391609\warm\test_predictions.csv
+warm,ADDA,44,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\results\runs\seed_44\20261229_164954_691906\warm\test_predictions.csv
+cold_protein,GraphDTA,42,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\GraphDTA\seed_42\20261229_174857_194926\cold_protein\test_predictions.csv
+cold_protein,GraphDTA,43,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\GraphDTA\seed_43\20261229_185633_162133\cold_protein\test_predictions.csv
+cold_protein,GraphDTA,44,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\GraphDTA\seed_44\20261229_200613_121735\cold_protein\test_predictions.csv
+cold_protein,AttentionDTA,42,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\AttentionDTA\seed_42\20261229_210429_119103\cold_protein\test_predictions.csv
+cold_protein,AttentionDTA,43,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\AttentionDTA\seed_43\20261229_213425_542424\cold_protein\test_predictions.csv
+cold_protein,AttentionDTA,44,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\AttentionDTA\seed_44\20261229_215841_249241\cold_protein\test_predictions.csv
+cold_protein,TSEDTA_encoder_adapter,42,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\TSEDTA_encoder_adapter\seed_42\20261230_011814_381826\cold_protein\test_predictions.csv
+cold_protein,TSEDTA_encoder_adapter,43,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\TSEDTA_encoder_adapter\seed_43\20261230_041718_215640\cold_protein\test_predictions.csv
+cold_protein,TSEDTA_encoder_adapter,44,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\competitors\results\TSEDTA_encoder_adapter\seed_44\20261230_080720_219424\cold_protein\test_predictions.csv
+cold_protein,ADDA,42,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\results\runs\seed_42\20261229_163249_244079\cold_protein\test_predictions.csv
+cold_protein,ADDA,43,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\results\runs\seed_43\20261229_164702_294930\cold_protein\test_predictions.csv
+cold_protein,ADDA,44,C:\Users\ferre\OneDrive - FGV\Escritorio\ADDA\results\runs\seed_44\20261229_165839_824783\cold_protein\test_predictions.csv

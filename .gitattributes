@@ -1,0 +1,10 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.pdf binary
+*.png binary
+# Dataset and split hashes are byte-exact.
+data/** -text
+# Preserve archived third-party sources exactly.
+competitors/AttentionDTA_TCBB/** -text
+competitors/TSEDTA/** -text

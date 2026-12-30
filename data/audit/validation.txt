@@ -1,0 +1,11 @@
+Data and partition hashes verified. RDKit 2026.09.2
+19,046 rows, 14,536 ligand-targets, 7,268 complete comparisons. All structures parsed.
+warm source [5083, 733, 1452] eligible [5083, 403, 782]
+  train proteins 513 top five observations 745 identical Morgan r3 44
+  val proteins 127 top five observations 77 identical Morgan r3 2
+  test proteins 184 top five observations 142 identical Morgan r3 1
+cold_protein source [5106, 572, 1590] eligible [5106, 262, 991]
+  train proteins 402 top five observations 866 identical Morgan r3 30
+  val proteins 34 top five observations 177 identical Morgan r3 4
+  test proteins 73 top five observations 539 identical Morgan r3 4
+PASS

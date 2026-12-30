@@ -1,0 +1,3 @@
+split,model,total,both_and_difference,difference_only,affinities_only,neither,both_and_difference_pct,difference_only_pct,affinities_only_pct,neither_pct
+warm,ADDA,782,334,215,39,194,42.710997442455245,27.493606138107417,4.987212276214834,24.808184143222505
+cold_protein,ADDA,991,217,450,37,287,21.8970736629667,45.40867810292634,3.7336024217961654,28.960645812310798

@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\centering
+\caption{Binding affinity and stereoselectivity prediction. Values are mean $\pm$ sample standard deviation across independent runs.}
+\label{tab:adda-affinity}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccccc@{}}
+\toprule
+& \multicolumn{3}{c}{Binding affinity} & \multicolumn{2}{c}{Signed difference} & \multicolumn{3}{c}{Stereoselectivity by $\delta$} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(l){7-9}
+& \multicolumn{3}{c}{$y$} & \multicolumn{2}{c}{$\Delta y$} & $\delta=0$ & $0<\delta<1$ & $\delta\geq1$ \\
+Method & RMSE$\downarrow$ & $R^2\uparrow$ & CI$\uparrow$ & RMSE$\downarrow$ & $r\uparrow$ & MAE$\downarrow$ & Acc. (\%)$\uparrow$ & Acc. (\%)$\uparrow$ \\
+\midrule
+\multicolumn{9}{@{}l}{\textit{Warm start}}\\
+GraphDTA & \shortstack[c]{1.059\\{\scriptsize$\pm 0.020$}} & \shortstack[c]{0.365\\{\scriptsize$\pm 0.024$}} & \shortstack[c]{0.720\\{\scriptsize$\pm 0.026$}} & -- & -- & -- & -- & -- \\
+AttentionDTA & \shortstack[c]{0.845\\{\scriptsize$\pm 0.023$}} & \shortstack[c]{0.596\\{\scriptsize$\pm 0.022$}} & \shortstack[c]{0.791\\{\scriptsize$\pm 0.007$}} & \shortstack[c]{0.694\\{\scriptsize$\pm 0.013$}} & \shortstack[c]{0.603\\{\scriptsize$\pm 0.021$}} & \shortstack[c]{0.324\\{\scriptsize$\pm 0.105$}} & \shortstack[c]{65.449\\{\scriptsize$\pm 1.495$}} & \shortstack[c]{85.684\\{\scriptsize$\pm 1.958$}} \\
+TSEDTA & \shortstack[c]{0.898\\{\scriptsize$\pm 0.024$}} & \shortstack[c]{0.544\\{\scriptsize$\pm 0.025$}} & \shortstack[c]{0.766\\{\scriptsize$\pm 0.008$}} & \shortstack[c]{0.774\\{\scriptsize$\pm 0.011$}} & \shortstack[c]{0.429\\{\scriptsize$\pm 0.028$}} & \shortstack[c]{\textbf{0.162}\\{\scriptsize$\pm 0.041$}} & \shortstack[c]{57.697\\{\scriptsize$\pm 3.548$}} & \shortstack[c]{71.795\\{\scriptsize$\pm 1.923$}} \\
+ADDA ($\lambda=0.75$) & \shortstack[c]{\textbf{0.737}\\{\scriptsize$\pm 0.007$}} & \shortstack[c]{\textbf{0.692}\\{\scriptsize$\pm 0.006$}} & \shortstack[c]{\textbf{0.817}\\{\scriptsize$\pm 0.002$}} & \shortstack[c]{\textbf{0.587}\\{\scriptsize$\pm 0.007$}} & \shortstack[c]{\textbf{0.743}\\{\scriptsize$\pm 0.001$}} & \shortstack[c]{0.352\\{\scriptsize$\pm 0.029$}} & \shortstack[c]{\textbf{70.266}\\{\scriptsize$\pm 1.448$}} & \shortstack[c]{\textbf{92.735}\\{\scriptsize$\pm 1.334$}} \\
+\midrule
+\multicolumn{9}{@{}l}{\textit{Protein cold start}}\\
+GraphDTA & \shortstack[c]{1.327\\{\scriptsize$\pm 0.058$}} & \shortstack[c]{-0.030\\{\scriptsize$\pm 0.089$}} & \shortstack[c]{0.539\\{\scriptsize$\pm 0.060$}} & -- & -- & -- & -- & -- \\
+AttentionDTA & \shortstack[c]{1.142\\{\scriptsize$\pm 0.012$}} & \shortstack[c]{0.238\\{\scriptsize$\pm 0.015$}} & \shortstack[c]{0.670\\{\scriptsize$\pm 0.018$}} & \shortstack[c]{0.799\\{\scriptsize$\pm 0.055$}} & \shortstack[c]{0.404\\{\scriptsize$\pm 0.136$}} & \shortstack[c]{0.149\\{\scriptsize$\pm 0.089$}} & \shortstack[c]{57.790\\{\scriptsize$\pm 4.795$}} & \shortstack[c]{78.387\\{\scriptsize$\pm 8.692$}} \\
+TSEDTA & \shortstack[c]{1.250\\{\scriptsize$\pm 0.037$}} & \shortstack[c]{0.085\\{\scriptsize$\pm 0.054$}} & \shortstack[c]{0.627\\{\scriptsize$\pm 0.028$}} & \shortstack[c]{0.857\\{\scriptsize$\pm 0.019$}} & \shortstack[c]{0.204\\{\scriptsize$\pm 0.095$}} & \shortstack[c]{\textbf{0.074}\\{\scriptsize$\pm 0.056$}} & \shortstack[c]{54.372\\{\scriptsize$\pm 1.076$}} & \shortstack[c]{62.253\\{\scriptsize$\pm 3.662$}} \\
+ADDA ($\lambda=0.75$) & \shortstack[c]{\textbf{1.029}\\{\scriptsize$\pm 0.065$}} & \shortstack[c]{\textbf{0.379}\\{\scriptsize$\pm 0.079$}} & \shortstack[c]{\textbf{0.704}\\{\scriptsize$\pm 0.036$}} & \shortstack[c]{\textbf{0.657}\\{\scriptsize$\pm 0.070$}} & \shortstack[c]{\textbf{0.664}\\{\scriptsize$\pm 0.090$}} & \shortstack[c]{0.193\\{\scriptsize$\pm 0.024$}} & \shortstack[c]{\textbf{63.870}\\{\scriptsize$\pm 2.197$}} & \shortstack[c]{\textbf{88.280}\\{\scriptsize$\pm 4.093$}} \\
+\bottomrule
+\end{tabular*}
+\par\smallskip\footnotesize TSEDTA uses the documented SMILES Transformer hidden-state adapter.
+\end{table*}

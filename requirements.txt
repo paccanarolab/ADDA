@@ -1,0 +1,15 @@
+# Reuse the existing working CUDA/PyTorch environment whenever possible.
+# Install the CUDA-compatible PyTorch wheel before these dependencies.
+torch==2.5.1
+rdkit==2026.9.2
+numpy
+pandas
+scipy
+scikit-learn
+torch-geometric
+tqdm
+matplotlib
+prefetch_generator
+tensorboardX
+# ESM-C generation requires the existing EvolutionaryScale esm environment.
+# Do not install fair-esm into that environment.

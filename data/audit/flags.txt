@@ -1,0 +1,17 @@
+Retained measurement rows: 19046
+Aggregated affinities: 14536; pair-protein observations: 7268
+Shared assays: 6817
+No-shared-assay large difference threshold: 2 pKi
+Negligible preference reversal tolerance: 0.3 pKi
+preference_reversal                 25
+large_discrepancy                    1
+contradictory_assays                52
+exact_swap                           0
+possible_unit_error                 50
+no_shared_assay                    451
+no_shared_large_difference          34
+preference_reversal_negligible      24
+preference_reversal_substantial      1
+any_original_flag                  122
+any_implemented_flag               152
+Newly flagged observations: 30

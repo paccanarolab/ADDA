@@ -1,0 +1,8 @@
+Max absolute retained pKi round-trip difference 8.881784197001252e-16
+All retained IDs, sequences, structures, Ki values and float32 labels identical
+<class 'numpy.float32'> cross-target switches and strong switches 640 103
+<class 'numpy.float32'> none/weak/strong 241 5080 1947
+<class 'numpy.float64'> cross-target switches and strong switches 640 103
+<class 'numpy.float64'> none/weak/strong 240 5079 1949
+warm original paper test comparisons in common 166
+cold_protein original paper test comparisons in common 734

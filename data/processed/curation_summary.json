@@ -1,0 +1,90 @@
+{
+  "policy": "Source-supported and unresolved-provenance exclusions; no imputation or reassignment",
+  "registry_date": "2026-12-28",
+  "registry_records": 455,
+  "recuration": true,
+  "registry_match_status": {
+    "matched": 455
+  },
+  "direct_exclusions": 455,
+  "direct_exclusions_by_reason": {
+    "FLAP_racemate": 1,
+    "FLAP_stereo_quarantine": 4,
+    "ORL_wrong_sequence": 12,
+    "NET_wrong_column": 4,
+    "opioid_transcription": 2,
+    "opioid_censored": 3,
+    "D3_patent_racemate": 3,
+    "beta_unit": 73,
+    "ER_stereo_quarantine": 82,
+    "D2_D3_swap": 4,
+    "within_assay_unresolved": 17,
+    "HPK1_racemate": 5,
+    "HPK1_unit": 57,
+    "ENPP1_range_midpoint": 13,
+    "ENPP1_unit": 83,
+    "D1_wrong_column": 1,
+    "M3_wrong_subtype": 2,
+    "D2_short_long_mismatch": 58,
+    "swap_source_supported": 12,
+    "swap_unresolved": 12,
+    "M1_unit": 2,
+    "alpha_wrong_subtype": 1,
+    "CB_racemate": 3,
+    "ER_mutant_wrong_sequence": 1
+  },
+  "collateral_exclusions": 12,
+  "touched_pair_protein_observations": 184,
+  "removed_pair_protein_observations": 124,
+  "before": {
+    "measurement_rows": 19513,
+    "known_assay_rows": 18832,
+    "unknown_assay_rows": 681,
+    "aggregated_ligand_protein_interactions": 14784,
+    "ligands": 8764,
+    "protein_sequences": 575,
+    "chemical_enantiomer_pairs": 4382,
+    "pair_protein_observations": 7392,
+    "multi_target_pairs": 1732,
+    "multi_target_observations": 4742
+  },
+  "after": {
+    "measurement_rows": 19046,
+    "known_assay_rows": 18380,
+    "unknown_assay_rows": 666,
+    "aggregated_ligand_protein_interactions": 14536,
+    "ligands": 8582,
+    "protein_sequences": 574,
+    "chemical_enantiomer_pairs": 4291,
+    "pair_protein_observations": 7268,
+    "multi_target_pairs": 1715,
+    "multi_target_observations": 4692
+  },
+  "input_sha256": {
+    "drugs": "b1c61b232af88dcbfdbc35a7cabdcd55852d1e7359d3afa194b1e69a7978c95c",
+    "proteins": "88b8685cda70d92fff30baecfee6b2c088dbe05e8d651504c56abae4f6a14827",
+    "affinities": "188c7e6debc9543d7aa6e47f65745a2057f4d03e82fd9a46e82d73a513cc573f",
+    "enantiomer_pairs": "c9e68548338ee135b63bc964325b727f88ce88fe1dae08247a2e3390e1806a9e"
+  },
+  "output_sha256": {
+    "drugs": "e880b7e4552c5f7dcd87e4682be655bda48d302b614ce67e26b7c531b21bdb82",
+    "proteins": "365aa70d244da71a5c39c81edb084c23438e1b9c3fb270539dbf3f7b3aa822c4",
+    "affinities": "f123a92128a089ab28205148bf4db7901a34d88b26502a62fcf506fed88cc047",
+    "enantiomer_pairs": "ad8fa929e95ddec7b43cfbed470b1873f01db6810276dde30b08a8be3e526b1e"
+  },
+  "splits_regenerated": true,
+  "split_seed": 42,
+  "eligible_pair_counts": {
+    "warm": {
+      "train": 5083,
+      "val": 403,
+      "test": 782
+    },
+    "cold_protein": {
+      "train": 5106,
+      "val": 262,
+      "test": 991
+    }
+  },
+  "allow_unmatched": false
+}

@@ -1,0 +1,6 @@
+warm {'filtered': 1000, 'test': 782, 'train': 5083, 'val': 403} shared subset {'filtered': 956, 'test': 737, 'train': 4754, 'val': 370}
+ drug_id_x  drug_id_Px  protein_id  warm
+    747817      747826         595 train
+cold_protein {'filtered': 909, 'test': 991, 'train': 5106, 'val': 262} shared subset {'filtered': 859, 'test': 928, 'train': 4786, 'val': 244}
+ drug_id_x  drug_id_Px  protein_id cold_protein
+    747817      747826         595        train

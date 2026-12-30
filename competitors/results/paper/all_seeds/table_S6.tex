@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\caption{Joint accuracy of individual affinities and their signed difference. Both affinity errors and the difference error are compared with a tolerance of 0.5 pKi units. Predictions are averaged across the included runs before evaluation.}
+\label{tab:adda-joint}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccc@{}}
+\toprule
+& \multicolumn{3}{c}{Warm start} & \multicolumn{3}{c}{Protein cold start} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Criterion & AttentionDTA & TSEDTA & ADDA ($\lambda=0.75$) & AttentionDTA & TSEDTA & ADDA ($\lambda=0.75$) \\
+\midrule
+Both affinities and difference & 270 (34.53\%) & 232 (29.67\%) & \textbf{334 (42.71\%)} & 175 (17.66\%) & 165 (16.65\%) & \textbf{217 (21.90\%)} \\
+Difference only & 225 (28.77\%) & 226 (28.90\%) & 215 (27.49\%) & 413 (41.68\%) & 379 (38.24\%) & 450 (45.41\%) \\
+Both affinities only & 53 (6.78\%) & 39 (4.99\%) & 39 (4.99\%) & 43 (4.34\%) & 28 (2.83\%) & 37 (3.73\%) \\
+Neither criterion & 234 (29.92\%) & 285 (36.45\%) & \textbf{194 (24.81\%)} & 360 (36.33\%) & 419 (42.28\%) & \textbf{287 (28.96\%)} \\
+Total & 782 & 782 & 782 & 991 & 991 & 991 \\
+\bottomrule
+\end{tabular*}
+\end{table*}

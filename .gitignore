@@ -1,0 +1,38 @@
+# Python and editor environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.venv*/
+venv/
+env/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+# Reconstructable inputs and model artifacts
+/data/embeddings/
+/data/raw/
+/competitors/embeddings/
+/competitors/TSEDTA/honda/
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.safetensors
+# Training artifacts; retain only reviewed paper summaries
+/results/runs/
+/results/ablation/
+/results/paper/seed_*/
+/competitors/results/*/
+!/competitors/results/paper/
+/competitors/results/paper/seed_*/
+*.log
+*.zip
